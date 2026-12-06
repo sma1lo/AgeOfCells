@@ -21,9 +21,7 @@
 [![Pull Requests](https://img.shields.io/github/issues-pr/sma1lo/AgeOfCells)](https://github.com/sma1lo/AgeOfCells/pulls)
 [![Contributors](https://img.shields.io/github/contributors/sma1lo/AgeOfCells)](https://github.com/sma1lo/AgeOfCells/graphs/contributors)
 
-An interactive, geopolitical world simulation engine written in Java with **[Lanterna](https://github.com/mabe02/lanterna)**.
-Age of Cells models emergent historic dynamics on a grid, including territorial expansion, economic resource gathering, and state-driven diplomacy with master-vassal hierarchies and rebellion mechanics.
-
+A grid-based world simulation written in Java with **[Lanterna](https://github.com/mabe02/lanterna)**, featuring territory expansion, resource management, diplomacy, and rebellion mechanics.
 <p align="center">
   <img src="assets/preview.gif" alt="Age of Cells Simulation Preview" width="80%">
 </p>
