@@ -36,7 +36,7 @@ A grid-based world simulation written in Java with **[Lanterna](https://github.c
 * **Vassal System:** Masters collect tribute. Vassals have Liberty Desire and can rebel.
 * **Economy:** Income from land, capitals, ships and resources.
 * **Marauder:** Marauders appear randomly at the start of the game and when states collapse.
-* **Lanterna TUI:** Smooth terminal rendering with colors and keyboard controls.
+* **Lanterna TUI:** Terminal rendering with Lanterna.
 
 ---
 
